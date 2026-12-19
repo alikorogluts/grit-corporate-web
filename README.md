@@ -11,6 +11,16 @@
 
 GRIT's public website presents the company's services, products and news in Turkish and English. Its protected administration area supports management of website content. The site was developed as a real client project and is available at **[grit.com.tr](https://www.grit.com.tr/)**.
 
+## Interface screenshots
+
+Real captures from the live corporate website, taken on 19 December 2026.
+
+| Homepage | Product catalog |
+| --- | --- |
+| [![GRIT public homepage](docs/screenshots/home.jpg)](docs/screenshots/home.jpg) | [![GRIT product catalog](docs/screenshots/products.jpg)](docs/screenshots/products.jpg) |
+
+[Visit the live site](https://www.grit.com.tr/).
+
 ## Key capabilities
 
 | Area | Implementation |
